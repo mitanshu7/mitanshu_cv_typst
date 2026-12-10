@@ -1,5 +1,5 @@
 // #import "@preview/basic-resume:0.2.10": *
-#import "resume.typ": *
+#import "onepage/resume.typ": *
 // Put your personal information here, replacing mine
 #let name = "Mitanshu Sukhwani"
 #let location = "Bangalore, IN"
