@@ -76,9 +76,10 @@
   company: "Reckonsys Tech Labs Private Limited",
   dates: dates-helper(start-date: "Dec 2025", end-date: "Present"),
 )
-- Engineered a distributed Ray pipeline for embedding generation, scaling to 150M+ documents
-- Built a Django mock test platform replicating PTE and IELTS exam format, scoring, and behavior
-- Integrated guardrails and structured outputs into LLM workflows for safer, faster responses
+- Engineered a distributed Ray pipeline for semantic search, scaling to 150M+ academic papers on Runpod/Azure
+- Cut infrastructure costs by 3× through vector compression and mathematical optimizations that preserved accuracy
+- Built a Django/PostgreSQL/Celery mock test platform replicating PTE/IELTS exam format, scoring, and behavior
+- Implemented LLM guardrails and structured outputs to improve response safety, consistency, and speed
 
 
 #work(
