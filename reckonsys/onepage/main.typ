@@ -5,6 +5,7 @@
 #let location = "Bangalore, IN"
 #let email = "mitanshu.sukhwani@gmail.com"
 #let github = "mitanshu7"
+#let orcid = "0000-0002-0087-7289"
 #let linkedin = "mitanshusukhwani"
 #let phone = "+91 90991 99975"
 #let personal-site = "blog.papermatch.me"
@@ -18,8 +19,9 @@
   email: email,
   github: github,
   linkedin: linkedin,
+  orcid: orcid,
   phone: phone,
-  personal-site: personal-site,
+  // personal-site: personal-site,
   accent-color: "#006795",
   font: "Helvetica",
   paper: "us-letter",
