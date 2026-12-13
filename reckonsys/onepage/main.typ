@@ -1,5 +1,5 @@
 // #import "@preview/basic-resume:0.2.10": *
-#import "onepage/resume.typ": *
+#import "resume.typ": *
 // Put your personal information here, replacing mine
 #let name = "Mitanshu Sukhwani"
 #let location = "Bangalore, IN"
@@ -142,7 +142,7 @@
 #certificates(
   name: "PaperMatch",
   issuer: "International Conference on Applied AI and Scientific Machine Learning",
-  url: "https://casml.cc/posters-2024/#:~:text=Mitanshu%20Sukhwani*,Accelerating%20Scientific%20Discovery",
+  url: "https://web.archive.org/web/20250613141702/https://casml.cc/wp-content/uploads/2024/12/Mitanshu-_Poster_PaperMatch_compressed.pdf",
   date: "2024",
   file_type: "Proceedings",
 )
