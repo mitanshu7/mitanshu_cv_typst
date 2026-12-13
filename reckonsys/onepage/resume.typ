@@ -118,7 +118,7 @@
           ),
           contact-item(
             orcid,
-            prefix: [#box(baseline: 0.2em, image("assets/orcid.svg", height: 1em, alt: "ORCID iD"))],
+            prefix: [#box(baseline: 0.2em, outset: 0.2em, image("assets/orcid.svg", height: 1em, alt: "ORCID iD")) ],
             link-type: "https://orcid.org/",
           ),
         )
