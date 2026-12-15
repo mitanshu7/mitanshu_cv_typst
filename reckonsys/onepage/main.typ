@@ -106,7 +106,7 @@
   company: "Department of Physics, Indian Institute of Science Education and Reasearch (IISER)",
   dates: dates-helper(start-date: "Feb 2023", end-date: "Feb 2024"),
 )
-- Investigated brain network synchronization using a modified Kuramoto Model on various network topologies
+// - Investigated brain network synchronization using a modified Kuramoto Model on various network topologies
 - Developed an end-to-end EEG pipeline for brain network construction, graph feature extraction, and ML classification
 
 // == Projects
@@ -130,24 +130,21 @@
   activity: "Speaker at Cypher AI summit & Expo",
   dates: "Oct 2026",
 )
-- Presented #link("https://www.linkedin.com/posts/reckonsys_cypher2026-reckonsys-generativeai-activity-7513890948720955393-R1uI")[The Half-Life of a Prompt], a talk for 7000+ attendees
-- Argued that prompts decay with every model upgrade and should be re-evaluated on a schedule
-
+- Presented #link("https://www.linkedin.com/posts/reckonsys_cypher2026-reckonsys-generativeai-activity-7513890948720955393-R1uI")[The Half-Life of a Prompt] to 7000+ attendees on why prompts decay across model upgrades
 
 #extracurriculars(
   activity: "Speaker at Bengaluru Tech Week",
   dates: "Sep 2026",
 )
-- Designed and led #link("https://luma.com/o5lg4fhp")[The Agent Autopsy], a hands-on session for 250+ attendees
-- Dissected how AI agents fail in production, covering prompt injection, tool abuse, and mitigations
+- Led #link("https://luma.com/o5lg4fhp")[The Agent Autopsy], a hands-on session for 250+ attendees on how AI agents fail in production
 
 == Publications & Features
 #certificates(
-  name: "PaperMatch",
-  issuer: "International Conference on Applied AI and Scientific Machine Learning",
-  url: "https://web.archive.org/web/20250613141702/https://casml.cc/wp-content/uploads/2024/12/Mitanshu-_Poster_PaperMatch_compressed.pdf",
-  date: "2024",
-  file_type: "Proceedings",
+  name: "Saddle Node Bifurcation and Abrupt (De)Synchronization in DDA Coupled Oscillators",
+  issuer: "arXiv",
+  url: "https://arxiv.org/abs/2612.20205",
+  date: "2026",
+  file_type: "Preprint",
 )
 
 #certificates(
@@ -156,6 +153,14 @@
   url: "https://tailscale.com/blog/tailscale-jailbroken-kindle",
   date: "2025",
   file_type: "Blog",
+)
+
+#certificates(
+  name: "PaperMatch",
+  issuer: "International Conference on Applied AI and Scientific Machine Learning",
+  url: "https://web.archive.org/web/20250613141702/https://casml.cc/wp-content/uploads/2024/12/Mitanshu-_Poster_PaperMatch_compressed.pdf",
+  date: "2024",
+  file_type: "Proceedings",
 )
 
 == Certifications
